@@ -1,0 +1,208 @@
+# ==============================================================
+# macOS system files
+# ==============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network\ Trash\ Folder
+Temporary\ Items
+.apdisk
+*.icloud
+.CFUserTextEncoding
+
+# ==============================================================
+# SSH — never commit private keys or known_hosts
+# ==============================================================
+.ssh/id_rsa
+.ssh/id_rsa.pub
+.ssh/id_ed25519
+.ssh/id_ed25519.pub
+.ssh/id_dsa
+.ssh/id_dsa.pub
+.ssh/id_ecdsa
+.ssh/id_ecdsa.pub
+.ssh/known_hosts
+.ssh/known_hosts.old
+# Catch-all key/cert file patterns
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.keystore
+id_rsa
+id_ed25519
+id_dsa
+id_ecdsa
+
+# ==============================================================
+# Environment & generic secret files
+# ==============================================================
+.env
+.env.*
+.env.local
+.env.*.local
+*.secret
+secrets/
+credentials
+.credentials
+.netrc
+.curlrc
+
+# ==============================================================
+# AWS
+# ==============================================================
+.aws/credentials
+.aws/sso/
+.aws/cli/cache/
+
+# ==============================================================
+# Claude / Claude Code
+# ==============================================================
+.claude.json
+.claude.json.backup
+# Project-level Claude Code dir — ignore all except settings.json (shareable config)
+.claude/sessions/
+.claude/session-env/
+.claude/cache/
+.claude/debug/
+.claude/downloads/
+.claude/history.jsonl
+.claude/shell-snapshots/
+.claude/mcp-needs-auth-cache.json
+.claude/image-cache/
+.claude/file-history/
+.claude/ide/
+.claude/paste-cache/
+.claude/settings.local.json
+
+# ==============================================================
+# GitHub CLI
+# ==============================================================
+.config/gh/hosts.yml
+
+# ==============================================================
+# Vercel
+# ==============================================================
+.vercel/
+.config/vercel/
+.local/share/vercel/
+
+# ==============================================================
+# Supabase
+# ==============================================================
+.config/supabase/
+
+# ==============================================================
+# npm / yarn / pnpm — can contain registry auth tokens
+# ==============================================================
+.npmrc
+.yarnrc
+.yarnrc.yml
+.pnp.*
+
+# ==============================================================
+# Serverless Framework
+# ==============================================================
+.serverlessrc
+.serverless/
+
+# ==============================================================
+# Docker — contains registry credentials
+# ==============================================================
+.docker/config.json
+
+# ==============================================================
+# Google / GCP
+# ==============================================================
+application_default_credentials.json
+service-account*.json
+*-service-account.json
+google-credentials.json
+gcloud/credentials.db
+gcloud/access_tokens.db
+.config/gcloud/credentials.db
+.config/gcloud/access_tokens.db
+.config/gcloud/legacy_credentials/
+
+# ==============================================================
+# Miscellaneous credential files
+# ==============================================================
+*_credentials.json
+*_credentials.yml
+*_credentials.yaml
+.rbenv/version
+.ruby-version
+keychain-*
+*.jwk
+*.jwt
+
+# ==============================================================
+# Shell history & generated cache — not config
+# ==============================================================
+.zsh_history
+.bash_history
+.zcompdump
+.zcompdump-*
+.zsh/
+.lesshst
+.node_repl_history
+.python_history
+.sqlite_history
+.irb_history
+.psql_history
+.mysql_history
+.rediscli_history
+
+# ==============================================================
+# Vim / Neovim — generated data, not config
+# ==============================================================
+.viminfo
+.vim/
+.local/share/nvim/
+.local/state/nvim/
+
+# ==============================================================
+# Compiled / binary artifacts
+# ==============================================================
+*.zwc
+*.pyc
+*.pyo
+__pycache__/
+*.class
+*.o
+*.a
+*.so
+*.dylib
+
+# ==============================================================
+# Logs & temp files
+# ==============================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==============================================================
+# Large package installers (shouldn't be in a dotfiles repo)
+# ==============================================================
+*.pkg
+*.dmg
+*.iso
+AWSCLIV2.pkg
