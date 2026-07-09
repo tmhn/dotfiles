@@ -2,7 +2,11 @@
 
 My macOS development environment. Follow these steps in order on a new Mac.
 
-> A bootstrap script to automate this is planned — see [What's next](#whats-next).
+> **One-liner for a fresh Mac:**
+> ```sh
+> curl -fsSL https://raw.githubusercontent.com/tmhn/dotfiles/main/bootstrap.sh | bash
+> ```
+> Or run `bootstrap.sh` directly if you've already cloned the repo.
 
 ---
 
@@ -62,7 +66,7 @@ brew install --cask font-jetbrains-mono-nerd-font bruno
 ## 3. Clone this repo
 
 ```sh
-git clone git@github.com:tomhanson/dotfiles.git ~/dotfiles
+git clone git@github.com:tmhn/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ```
 
@@ -270,5 +274,5 @@ export CDK_DEFAULT_ACCOUNT=<your-account-id>
 
 ## What's next
 
-- [ ] `bootstrap.sh` — single script to automate steps 1–9
-- [ ] `Brewfile` — declarative brew bundle for all installs
+- [x] `bootstrap.sh` — single script to automate steps 1–11
+- [ ] `Brewfile` — declarative brew bundle for reproducible installs
